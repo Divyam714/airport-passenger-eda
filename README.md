@@ -55,7 +55,7 @@ A model using linear Regression Function of scikit learn and uses train_test_spl
 ## Screenshots
 
 ![dashboard.png](dashboard.png)
-![Linear Regression Results](linear_regression_results.png)
+![Linear Regression Results](Linear_regression_results.png)
 
 ## License
 
